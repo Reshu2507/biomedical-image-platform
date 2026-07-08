@@ -39,27 +39,6 @@ Author / Platform Architect: **Reshma**
 * **CI/CD Automation**: GitHub Actions
 
 ---
-
-## Quick Start Configuration
-
-To run the complete platform locally using Docker Compose:
-
-1. Clone the repository directory:
-   ```bash
-   cd C:\Users\reshm\biomedical-image-platform
-   ```
-2. Build and run the services:
-   ```bash
-   docker-compose up --build
-   ```
-3. Initialize the PostgreSQL schema and seed mock images:
-   ```bash
-   docker-compose exec backend python seed.py
-   ```
-4. Access the web interface at `http://localhost`.
-
----
-
 ## Repository Structure
 
 ```
